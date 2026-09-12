@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="易港豪｜Unity 客户端开发作品集">
+  <meta name="theme-color" content="#0b1020">
+  <title>易港豪｜Unity 客户端开发作品集</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell nav-wrap">
+      <a class="brand" href="#top" aria-label="返回顶部">
+        <span class="brand-mark">YG</span>
+        <span>易港豪</span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#project">项目</a>
+        <a href="#tech">技术</a>
+        <a href="#about">关于</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero shell">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">UNITY CLIENT DEVELOPER · PORTFOLIO</p>
+        <h1>易港豪<br><span>Unity 客户端开发</span></h1>
+        <p class="hero-lead">专注 Unity / C# 客户端开发。当前作品以完整可运行的移动游戏 Demo 为核心，覆盖 UI、资源管理、网络通信、数据驱动与战斗系统。</p>
+        <div class="tag-row" aria-label="核心技术栈">
+          <span>Unity 6</span><span>C#</span><span>UI Toolkit</span><span>Addressables</span><span>UniTask</span><span>MagicOnion</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn primary" href="#project">查看 GameAr</a>
+          <a class="btn ghost" href="#contact">联系方式</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal delay-1" aria-label="项目视觉占位">
+        <div class="visual-window">
+          <div class="window-bar"><i></i><i></i><i></i><span>GameAr / Android</span></div>
+          <div class="visual-stage">
+            <div class="orbit orbit-a"></div>
+            <div class="orbit orbit-b"></div>
+            <div class="game-card">
+              <small>FEATURED PROJECT</small>
+              <strong>GameAr</strong>
+              <span>2D Turn-Based RPG Demo</span>
+            </div>
+          </div>
+          <div class="visual-meta"><span>Unity 6.3 LTS</span><span>Android · IL2CPP</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="metrics shell reveal" aria-label="项目概览">
+      <div><b>01</b><span>主展示项目</span></div>
+      <div><b>4v4</b><span>ATB 回合制战斗</span></div>
+      <div><b>Client + Server</b><span>完整前后端链路</span></div>
+      <div><b>Android</b><span>移动端实际运行</span></div>
+    </section>
+
+    <section id="project" class="section shell">
+      <div class="section-head reveal">
+        <div><p class="eyebrow">FEATURED PROJECT</p><h2>GameAr</h2></div>
+        <p>面向求职作品集制作的小型 2D 回合制手游 Demo。重点不是堆砌功能数量，而是展示一套结构清晰、可以继续扩展的 Unity 客户端实现。</p>
+      </div>
+
+      <article class="project-card reveal">
+        <div class="project-media placeholder-media">
+          <span class="placeholder-label">项目主视觉 / 游戏截图占位</span>
+          <div class="fake-ui">
+            <div class="fake-top"></div>
+            <div class="fake-character left"></div>
+            <div class="fake-character right"></div>
+            <div class="fake-bottom"><i></i><i></i><i></i></div>
+          </div>
+        </div>
+        <div class="project-copy">
+          <div class="status"><span></span>持续开发中</div>
+          <h3>从登录、资源加载到战斗循环的一套完整客户端</h3>
+          <p>项目包含 Boot / Login / Game / Battle 主流程，使用 UI Toolkit 构建页面体系，Addressables 管理资源，UniTask 组织异步流程，并通过 MagicOnion 与 ASP.NET Core 服务端通信。</p>
+          <ul class="feature-list">
+            <li><b>UI 架构</b><span>UI Toolkit 页面、分层管理、加载遮罩与生命周期管理</span></li>
+            <li><b>战斗系统</b><span>4v4 固定站位、行动条 / ATB、技能、Buff / Debuff、回合推进</span></li>
+            <li><b>资源体系</b><span>Addressables 异步加载、远端资源与移动端构建流程</span></li>
+            <li><b>网络与数据</b><span>MagicOnion + MessagePack + JWT，客户端与 ASP.NET Core / PostgreSQL 后端协作</span></li>
+          </ul>
+          <div class="project-actions">
+            <a class="btn primary disabled-link" href="#" aria-disabled="true">▶ Bilibili 演示视频 · 待补</a>
+            <a class="btn ghost disabled-link" href="#" aria-disabled="true">GitHub 项目 · 待公开</a>
+          </div>
+        </div>
+      </article>
+
+      <div class="gallery-grid reveal">
+        <div class="gallery-item"><span>登录 / 启动流程截图</span></div>
+        <div class="gallery-item"><span>游戏大厅截图</span></div>
+        <div class="gallery-item"><span>角色 / 背包截图</span></div>
+        <div class="gallery-item"><span>战斗场景截图</span></div>
+      </div>
+    </section>
+
+    <section id="tech" class="section section-alt">
+      <div class="shell">
+        <div class="section-head reveal">
+          <div><p class="eyebrow">TECHNICAL FOCUS</p><h2>技术重点</h2></div>
+          <p>这部分只展示与 Unity 客户端岗位相关的能力，不把作品页做成“会多少工具”的清单。</p>
+        </div>
+        <div class="tech-grid">
+          <article class="tech-card reveal"><span>01</span><h3>客户端架构</h3><p>启动流程、服务初始化、场景切换、UI 页面管理与业务层解耦，强调职责边界和可维护性。</p><div class="mini-tags"><i>AppBootstrap</i><i>Feature</i><i>Session</i></div></article>
+          <article class="tech-card reveal delay-1"><span>02</span><h3>异步与资源</h3><p>使用 UniTask 处理网络与资源异步流程，结合 Addressables 管理本地 / 远端资源及释放时机。</p><div class="mini-tags"><i>UniTask</i><i>Addressables</i><i>IL2CPP</i></div></article>
+          <article class="tech-card reveal delay-2"><span>03</span><h3>UI Toolkit</h3><p>采用 UXML / USS 构建移动端 UI，页面逻辑与业务层分离，便于快速迭代和统一视觉规范。</p><div class="mini-tags"><i>UXML</i><i>USS</i><i>SVG</i></div></article>
+          <article class="tech-card reveal"><span>04</span><h3>网络通信</h3><p>MagicOnion / gRPC over HTTP/2，MessagePack DTO，共享程序集与 JWT 会话管理。</p><div class="mini-tags"><i>MagicOnion</i><i>JWT</i><i>MessagePack</i></div></article>
+          <article class="tech-card reveal delay-1"><span>05</span><h3>战斗逻辑</h3><p>行动条推进、速度排序、技能冷却、状态效果与事件驱动触发，为后续数据驱动扩展留出空间。</p><div class="mini-tags"><i>ATB</i><i>Buff</i><i>Event</i></div></article>
+          <article class="tech-card reveal delay-2"><span>06</span><h3>工程与部署</h3><p>Android 构建、IL2CPP、Git / GitHub，以及 ASP.NET Core + PostgreSQL 服务端联调与 Linux 部署经验。</p><div class="mini-tags"><i>Android</i><i>Git</i><i>Linux</i></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section shell about-grid">
+      <div class="about-main reveal">
+        <p class="eyebrow">ABOUT</p>
+        <h2>把作品做成真正能运行的东西。</h2>
+        <p>我目前的求职方向是 <strong>Unity 客户端开发</strong>。相比只展示零散功能或练习代码，我更希望用一个持续完善的完整项目证明自己能够处理实际客户端中的 UI、资源、网络、数据和游戏逻辑问题。</p>
+        <p>网页本身只作为作品入口：让招聘方可以快速看到项目、观看演示视频，并在需要时继续查看代码与实现说明。</p>
+      </div>
+      <aside class="about-aside reveal delay-1">
+        <div><span>方向</span><b>Unity 客户端 / 手游</b></div>
+        <div><span>主要语言</span><b>C#</b></div>
+        <div><span>当前引擎</span><b>Unity 6.3 LTS</b></div>
+        <div><span>目标平台</span><b>Android</b></div>
+      </aside>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <div class="shell contact-card reveal">
+        <div>
+          <p class="eyebrow">CONTACT</p>
+          <h2>易港豪</h2>
+          <p>Unity 客户端开发求职作品集</p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:a457546190@163.com"><span>EMAIL</span><b>a457546190@163.com</b></a>
+          <a href="https://github.com/a457546190" target="_blank" rel="noreferrer"><span>GITHUB</span><b>github.com/a457546190</b></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer shell">
+    <span>© <span id="year"></span> 易港豪</span>
+    <span>Built for Unity client development portfolio.</span>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
